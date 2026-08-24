@@ -1,0 +1,10 @@
+# Unified Trading Workspace Dependencies
+# Core Data & Mathematics
+numpy
+pandas
+requests
+openpyxl
+
+# Interactive Charting & UI
+streamlit
+plotly
